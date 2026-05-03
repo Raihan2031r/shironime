@@ -5,4 +5,4 @@ NPM : 2406413451
 ```
 -----
 
-Made with Next js for the frontend app and Express js for the backend app.
+Made with Next js for the frontend app, Neon for main database, Redis for caching and Express js for the backend app.
